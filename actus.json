@@ -1,146 +1,146 @@
 {
-  "lastUpdate": "2026-11-09T18:03:44.327Z",
+  "lastUpdate": "2026-11-16T17:43:03.725Z",
   "tweets": [
     {
       "id": "auto-1",
       "author": "Le Monde",
       "handle": "@lemondefr",
-      "topic": "sondages",
-      "text": "Présidentielle 2027 : jamais une élection n'a semblé si ouverte, mais la photographie reste floue. Comment expliquer ce paradoxe ?",
+      "topic": "systeme",
+      "text": "Marine Le Pen assure que la France ne pourrait plus aider financièrement Kiev si elle est élue. Volodymyr Zelensky avertit que cet arrêt réduirait les chances de l'Ukraine de tenir face à la Russie.",
       "likes": 2847,
-      "rt": 1123
+      "rt": 1203
     },
     {
       "id": "auto-2",
       "author": "France Info",
       "handle": "@franceinfo",
       "topic": "economie",
-      "text": "Hausse du smic de 1,6% dès décembre : le gouvernement annonce la deuxième augmentation la plus importante en 20 ans. Les syndicats la jugent insuffisante.",
-      "likes": 3421,
-      "rt": 1956
+      "text": "Crise du logement, pouvoir d'achat, précarité : les jeunes Français face à la vie chère. Suivez notre enquête « Fractures françaises » en direct.",
+      "likes": 1564,
+      "rt": 892
     },
     {
       "id": "auto-3",
-      "author": "Libération",
-      "handle": "@libe",
-      "topic": "gauche",
-      "text": "Teddy Riner annonce sa candidature pour 2027. Le judoka peut-il convertir sa popularité en bulletins de vote ? Les sondeurs affichent leur prudence.",
-      "likes": 4156,
-      "rt": 2341
-    },
-    {
-      "id": "auto-4",
       "author": "Mediapart",
       "handle": "@mediapart",
       "topic": "systeme",
-      "text": "Cour des comptes : geler les avancements et promotions dans la fonction publique permettrait d'économiser 3,8 milliards. Les syndicats dénoncent une atteinte aux droits.",
-      "likes": 2134,
-      "rt": 987
+      "text": "Au procès des policiers qui ont tabassé Michel Zecler : des collègues amnésiques, sans regrets ni compassion. L'omerta dans la police en question.",
+      "likes": 3421,
+      "rt": 1847
+    },
+    {
+      "id": "auto-4",
+      "author": "Le Monde",
+      "handle": "@lemondefr",
+      "topic": "gauche",
+      "text": "La France insoumise maille le territoire avec ses réunions publiques pour consolider sa base électorale et s'imposer à gauche avant 2027.",
+      "likes": 1298,
+      "rt": 647
     },
     {
       "id": "auto-5",
-      "author": "Le Figaro",
-      "handle": "@lefigaro",
-      "topic": "centre",
-      "text": "Édouard Philippe persiste sur la surreprésentation de jeunes issus de l'immigration dans les pillages. Le débat sur la cohésion nationale s'intensifie.",
-      "likes": 3567,
-      "rt": 1842
+      "author": "France Info",
+      "handle": "@franceinfo",
+      "topic": "sondages",
+      "text": "Alerte sur l'antisémitisme : 24% des Français adhèrent à des préjugés envers les Juifs selon un sondage Ifop-Fondapol. Des chiffres comparables à ceux d'il y a 12 ans.",
+      "likes": 2156,
+      "rt": 1403
     },
     {
       "id": "auto-6",
-      "author": "France Info",
-      "handle": "@franceinfo",
-      "topic": "systeme",
-      "text": "Liberté de manifester en question : à Lyon, centre-ville bunkerisé, interdictions massives et surveillance. Comment concilier sécurité et droit de protestation ?",
-      "likes": 2876,
-      "rt": 1654
+      "author": "Le Monde",
+      "handle": "@lemondefr",
+      "topic": "municipales",
+      "text": "Wittelsheim accueille une nouvelle élection municipale en janvier. Le scrutin de mars avait été annulé pour irrégularités dans la seule ville alsacienne aux mains du RN.",
+      "likes": 876,
+      "rt": 523
     },
     {
       "id": "auto-7",
-      "author": "Le Monde",
-      "handle": "@lemondefr",
-      "topic": "economie",
-      "text": "Ukraine au cœur de la campagne 2027 : la question géopolitique divise les candidats, mais tous prétendent que la France pourrait peser seule face aux grandes puissances.",
-      "likes": 3245,
+      "author": "Mediapart",
+      "handle": "@mediapart",
+      "topic": "gauche",
+      "text": "Les gauches françaises fracturées par les enjeux internationaux : Ukraine, Palestine, Chine. Des divisions qui reflètent des conceptions politiques fondamentalement différentes.",
+      "likes": 2734,
       "rt": 1521
     },
     {
       "id": "auto-8",
-      "author": "Mediapart",
-      "handle": "@mediapart",
-      "topic": "gauche",
-      "text": "RN et LFI structurent la campagne, mais le centre-droit demeure flou. Quel projet pour le reste de l'offre politique en vue de 2027 ?",
-      "likes": 2654,
-      "rt": 1289
+      "author": "France Info",
+      "handle": "@franceinfo",
+      "topic": "economie",
+      "text": "François Villeroy de Galhau : « Nous pouvons sortir de la dette ». L'ancien Gouverneur de la Banque de France détaille son plan pour les finances publiques.",
+      "likes": 1687,
+      "rt": 734
     }
   ],
   "mediaTopics": [
     {
-      "label": "Élection présidentielle 2027",
+      "label": "Présidentielle 2027",
       "pct": 28,
       "color": "#1F2937"
     },
     {
-      "label": "Économie et travail",
-      "pct": 22,
-      "color": "#059669"
-    },
-    {
-      "label": "Fonction publique",
-      "pct": 12,
-      "color": "#0891B2"
-    },
-    {
-      "label": "Politique internationale",
-      "pct": 15,
+      "label": "Économie et pouvoir d'achat",
+      "pct": 18,
       "color": "#DC2626"
     },
     {
-      "label": "Mouvements sociaux",
-      "pct": 13,
-      "color": "#F59E0B"
+      "label": "Politique étrangère",
+      "pct": 16,
+      "color": "#2563EB"
     },
     {
-      "label": "Débats de société",
-      "pct": 8,
-      "color": "#8B5CF6"
+      "label": "Divisiones à gauche",
+      "pct": 14,
+      "color": "#EA580C"
     },
     {
-      "label": "Médias et institutions",
-      "pct": 2,
+      "label": "Sécurité et police",
+      "pct": 10,
       "color": "#6B7280"
+    },
+    {
+      "label": "Affaires locales",
+      "pct": 8,
+      "color": "#10B981"
+    },
+    {
+      "label": "Société civile",
+      "pct": 6,
+      "color": "#8B5CF6"
     }
   ],
   "hotTopics": [
     {
       "id": "topic-1",
-      "title": "L'effet Teddy Riner : star politique ou candidature de rupture ?",
-      "summary": "Comment une grande popularité se transforme-t-elle en projet présidentiel crédible ? La trajectoire du judoka redéfinit-elle l'entrée en politique des personnalités publiques ?"
+      "title": "Aide à l'Ukraine : rupture programmatique à gauche",
+      "summary": "La France doit-elle continuer son soutien financier à Kiev ? Un désaccord majeur entre les candidats de gauche qui pourrait redessiner le paysage politique de 2027."
     },
     {
       "id": "topic-2",
-      "title": "Smic, emploi et cohésion : quelle mesure pour quel impact ?",
-      "summary": "Face aux mobilisations sociales, l'augmentation de 1,6% satisfait-elle les attentes légitimes des salariés, ou creuse-t-elle davantage le malaise ?"
+      "title": "Crise du logement : les jeunes en première ligne",
+      "summary": "La vie chère et l'accès au logement deviennent des enjeux électoraux centraux. Comment les candidats répondent-ils aux attentes d'une génération précarisée ?"
     },
     {
       "id": "topic-3",
-      "title": "Ukraine, géopolitique et promesses électorales : le retour du réalisme",
-      "summary": "Peut-on construire une politique étrangère crédible en 2027 sans l'accepter comme priorité centrale de la campagne présidentielle ?"
+      "title": "Violence policière : vers une réforme du système ?",
+      "summary": "Le procès Zecler révèle une culture d'omerta au sein de la police. Quelle responsabilité institutionnelle face à ces dysfonctionnements ?"
     },
     {
       "id": "topic-4",
-      "title": "Discriminations en France : entre déni et reconnaissance institutionnelle",
-      "summary": "Comment les candidats peuvent-ils ignorer les réalités d'intégration et de cohésion sociale sans perdre légitimité et crédibilité ?"
+      "title": "Fragmentation des gauches : fédérer ou perdre ?",
+      "summary": "LFI, Verts, Socialistes et Communistes divisés sur l'international comme le national. Peut-on construire une alternative progressiste crédible ?"
     },
     {
       "id": "topic-5",
-      "title": "Libertés publiques et ordre : où trace-t-on la ligne en 2027 ?",
-      "summary": "Entre bunkerisation urbaine et droit de manifester, quel équilibre la France cherche-t-elle pour les cinq prochaines années ?"
+      "title": "Préjugés antisémites : un problème persistant",
+      "summary": "24% des Français adhèrent à des stéréotypes sur les Juifs. Comment les politiques comptent-elles combattre ce phénomène enraciné ?"
     },
     {
       "id": "topic-6",
-      "title": "Centre politique : existe-t-il une offre alternative au clivage RN-LFI ?",
-      "summary": "Pourquoi la campagne 2027 semble-t-elle structurée par les extrêmes tandis que l'espace central demeure fragmenté et peu incarné ?"
+      "title": "Redressement financier : mythe ou réalité ?",
+      "summary": "Peut-on vraiment sortir de la dette française en quelques années ? Les promesses électorales sont-elles tenues à la réalité économique ?"
     }
   ]
 }
