@@ -1,146 +1,146 @@
 {
-  "lastUpdate": "2026-11-16T17:43:03.725Z",
+  "lastUpdate": "2026-11-30T20:40:53.149Z",
   "tweets": [
     {
       "id": "auto-1",
       "author": "Le Monde",
       "handle": "@lemondefr",
       "topic": "systeme",
-      "text": "Marine Le Pen assure que la France ne pourrait plus aider financièrement Kiev si elle est élue. Volodymyr Zelensky avertit que cet arrêt réduirait les chances de l'Ukraine de tenir face à la Russie.",
-      "likes": 2847,
-      "rt": 1203
+      "text": "Nicolas Sarkozy condamné à 5 ans de prison ferme en appel pour l'affaire du financement libyen. L'ancien président se pourvoit en cassation et ne sera pas incarcéré immédiatement.",
+      "likes": 2840,
+      "rt": 1205
     },
     {
       "id": "auto-2",
-      "author": "France Info",
-      "handle": "@franceinfo",
-      "topic": "economie",
-      "text": "Crise du logement, pouvoir d'achat, précarité : les jeunes Français face à la vie chère. Suivez notre enquête « Fractures françaises » en direct.",
-      "likes": 1564,
+      "author": "Libération",
+      "handle": "@libe",
+      "topic": "gauche",
+      "text": "Écologistes et insoumis scellent un accord de coalition pour 2027. Les adhérents des Verts voteront du 10 au 13 décembre sur cette alliance autour de Jean-Luc Mélenchon.",
+      "likes": 1950,
       "rt": 892
     },
     {
       "id": "auto-3",
-      "author": "Mediapart",
-      "handle": "@mediapart",
-      "topic": "systeme",
-      "text": "Au procès des policiers qui ont tabassé Michel Zecler : des collègues amnésiques, sans regrets ni compassion. L'omerta dans la police en question.",
-      "likes": 3421,
-      "rt": 1847
-    },
-    {
-      "id": "auto-4",
-      "author": "Le Monde",
-      "handle": "@lemondefr",
-      "topic": "gauche",
-      "text": "La France insoumise maille le territoire avec ses réunions publiques pour consolider sa base électorale et s'imposer à gauche avant 2027.",
-      "likes": 1298,
-      "rt": 647
-    },
-    {
-      "id": "auto-5",
       "author": "France Info",
       "handle": "@franceinfo",
       "topic": "sondages",
-      "text": "Alerte sur l'antisémitisme : 24% des Français adhèrent à des préjugés envers les Juifs selon un sondage Ifop-Fondapol. Des chiffres comparables à ceux d'il y a 12 ans.",
-      "likes": 2156,
-      "rt": 1403
+      "text": "Présidentielle 2027 : Le Pen et Mélenchon continuent de dominer les sondages. Mais un scénario d'émergence d'un troisième candidat existe toujours selon les analystes.",
+      "likes": 1620,
+      "rt": 743
+    },
+    {
+      "id": "auto-4",
+      "author": "Mediapart",
+      "handle": "@mediapart",
+      "topic": "systeme",
+      "text": "Affaire Sarkozy-Kadhafi : la cour d'appel confirme qu'existe un pacte corruptif entre l'ex-président et le régime libyen pour financer la campagne de 2007.",
+      "likes": 3120,
+      "rt": 1587
+    },
+    {
+      "id": "auto-5",
+      "author": "Le Figaro",
+      "handle": "@lefigaro",
+      "topic": "systeme",
+      "text": "Nicolas Sarkozy privé de droit de vote et d'éligibilité pour 5 ans, mais il conserve son droit de parole. Décryptage d'une condamnation aux contours complexes.",
+      "likes": 1480,
+      "rt": 621
     },
     {
       "id": "auto-6",
-      "author": "Le Monde",
-      "handle": "@lemondefr",
-      "topic": "municipales",
-      "text": "Wittelsheim accueille une nouvelle élection municipale en janvier. Le scrutin de mars avait été annulé pour irrégularités dans la seule ville alsacienne aux mains du RN.",
-      "likes": 876,
-      "rt": 523
+      "author": "France Info",
+      "handle": "@franceinfo",
+      "topic": "centre",
+      "text": "Manuel Valls dénonce l'intenable statu quo des outre-mer dans un nouvel essai. L'ancien ministre revient sur la crise de Nouvelle-Calédonie et l'accord rejeté de Bougival.",
+      "likes": 892,
+      "rt": 348
     },
     {
       "id": "auto-7",
-      "author": "Mediapart",
-      "handle": "@mediapart",
-      "topic": "gauche",
-      "text": "Les gauches françaises fracturées par les enjeux internationaux : Ukraine, Palestine, Chine. Des divisions qui reflètent des conceptions politiques fondamentalement différentes.",
-      "likes": 2734,
-      "rt": 1521
+      "author": "Le Monde",
+      "handle": "@lemondefr",
+      "topic": "centre",
+      "text": "Présidentielle 2027 : le groupe parlementaire LIOT se déchire à 5 mois du scrutin. Les soutiens divergents à Teddy Riner et David Lisnard cristallisent les tensions.",
+      "likes": 1105,
+      "rt": 456
     },
     {
       "id": "auto-8",
-      "author": "France Info",
-      "handle": "@franceinfo",
-      "topic": "economie",
-      "text": "François Villeroy de Galhau : « Nous pouvons sortir de la dette ». L'ancien Gouverneur de la Banque de France détaille son plan pour les finances publiques.",
-      "likes": 1687,
-      "rt": 734
+      "author": "Libération",
+      "handle": "@libe",
+      "topic": "gauche",
+      "text": "Teddy Riner perd ses soutiens : le responsable des parrainages claque la porte. Les départs s'accumulent dans l'équipe du candidat-judoka à deux mois du scrutin.",
+      "likes": 1340,
+      "rt": 587
     }
   ],
   "mediaTopics": [
     {
-      "label": "Présidentielle 2027",
-      "pct": 28,
-      "color": "#1F2937"
-    },
-    {
-      "label": "Économie et pouvoir d'achat",
-      "pct": 18,
+      "label": "Affaire Sarkozy-Libye",
+      "pct": 32,
       "color": "#DC2626"
     },
     {
-      "label": "Politique étrangère",
-      "pct": 16,
+      "label": "Présidentielle 2027",
+      "pct": 28,
       "color": "#2563EB"
     },
     {
-      "label": "Divisiones à gauche",
-      "pct": 14,
+      "label": "Coalitions gauche",
+      "pct": 18,
       "color": "#EA580C"
     },
     {
-      "label": "Sécurité et police",
+      "label": "Crises outre-mer",
       "pct": 10,
+      "color": "#7C3AED"
+    },
+    {
+      "label": "Dynamiques droite-centre",
+      "pct": 7,
+      "color": "#0891B2"
+    },
+    {
+      "label": "Affrontements sociaux",
+      "pct": 3,
       "color": "#6B7280"
     },
     {
-      "label": "Affaires locales",
-      "pct": 8,
+      "label": "Contexte européen",
+      "pct": 2,
       "color": "#10B981"
-    },
-    {
-      "label": "Société civile",
-      "pct": 6,
-      "color": "#8B5CF6"
     }
   ],
   "hotTopics": [
     {
       "id": "topic-1",
-      "title": "Aide à l'Ukraine : rupture programmatique à gauche",
-      "summary": "La France doit-elle continuer son soutien financier à Kiev ? Un désaccord majeur entre les candidats de gauche qui pourrait redessiner le paysage politique de 2027."
+      "title": "Jusqu'où peut-on juger un ancien président ?",
+      "summary": "La condamnation de Sarkozy à 5 ans ferme sans incarcération immédiate soulève des questions sur la responsabilité pénale des anciens chefs d'État et l'effectivité de la justice. Que signifie vraiment cette peine ?"
     },
     {
       "id": "topic-2",
-      "title": "Crise du logement : les jeunes en première ligne",
-      "summary": "La vie chère et l'accès au logement deviennent des enjeux électoraux centraux. Comment les candidats répondent-ils aux attentes d'une génération précarisée ?"
+      "title": "La gauche française peut-elle gouverner unie en 2027 ?",
+      "summary": "L'accord écologistes-insoumis sur Mélenchon marque une tentative d'unification. Mais quels seront les enjeux réels de cette coalition et ses chances face aux autres candidatures ?"
     },
     {
       "id": "topic-3",
-      "title": "Violence policière : vers une réforme du système ?",
-      "summary": "Le procès Zecler révèle une culture d'omerta au sein de la police. Quelle responsabilité institutionnelle face à ces dysfonctionnements ?"
+      "title": "Qui sera le troisième candidat de la présidentielle ?",
+      "summary": "Avec Le Pen et Mélenchon en tête des sondages, l'hypothèse d'une émergence d'un candidat alternatif reste ouverte. Quels profils et quels programmes pourraient incarner cette rupture ?"
     },
     {
       "id": "topic-4",
-      "title": "Fragmentation des gauches : fédérer ou perdre ?",
-      "summary": "LFI, Verts, Socialistes et Communistes divisés sur l'international comme le national. Peut-on construire une alternative progressiste crédible ?"
+      "title": "L'extrême droite européenne change-t-elle la donne politique ?",
+      "summary": "En Espagne, Vox pourrait entrer au gouvernement. Cette tendance à droite de l'Europe affectera-t-elle les trajectoires de la France et l'équilibre continental en 2027 ?"
     },
     {
       "id": "topic-5",
-      "title": "Préjugés antisémites : un problème persistant",
-      "summary": "24% des Français adhèrent à des stéréotypes sur les Juifs. Comment les politiques comptent-elles combattre ce phénomène enraciné ?"
+      "title": "Les outre-mer sont-elles abandonnées par la République ?",
+      "summary": "Manuel Valls dénonce le statu quo intenable de ces territoires. Comment la présidentielle 2027 adressera-t-elle les crises récurrentes de la Nouvelle-Calédonie et des DOM-TOM ?"
     },
     {
       "id": "topic-6",
-      "title": "Redressement financier : mythe ou réalité ?",
-      "summary": "Peut-on vraiment sortir de la dette française en quelques années ? Les promesses électorales sont-elles tenues à la réalité économique ?"
+      "title": "La fragmentation des candidatures centrifuge-t-elle la droite ?",
+      "summary": "Les divisions au sein du groupe LIOT et les départs chez Teddy Riner illustrent une éparpillement des forces modérées. Peuvent-elles se recomposer avant 2027 ?"
     }
   ]
 }
