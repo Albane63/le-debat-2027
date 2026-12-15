@@ -1,146 +1,146 @@
 {
-  "lastUpdate": "2026-11-30T20:40:53.149Z",
+  "lastUpdate": "2026-12-15T04:18:04.339Z",
   "tweets": [
     {
       "id": "auto-1",
       "author": "Le Monde",
       "handle": "@lemondefr",
-      "topic": "systeme",
-      "text": "Nicolas Sarkozy condamné à 5 ans de prison ferme en appel pour l'affaire du financement libyen. L'ancien président se pourvoit en cassation et ne sera pas incarcéré immédiatement.",
-      "likes": 2840,
+      "topic": "gauche",
+      "text": "Mélenchon en Martinique : « L'esclavage a été la volonté des puissants ». Le candidat LFI poursuit sa campagne aux Antilles.",
+      "likes": 2340,
       "rt": 1205
     },
     {
       "id": "auto-2",
-      "author": "Libération",
-      "handle": "@libe",
+      "author": "Mediapart",
+      "handle": "@mediapart",
       "topic": "gauche",
-      "text": "Écologistes et insoumis scellent un accord de coalition pour 2027. Les adhérents des Verts voteront du 10 au 13 décembre sur cette alliance autour de Jean-Luc Mélenchon.",
-      "likes": 1950,
-      "rt": 892
+      "text": "Coalition LFI-Écologistes : Marine Tondelier appelle Mélenchon à des « mots forts » contre l'antisémitisme. « L'erreur est humaine », répond l'insoumis.",
+      "likes": 3120,
+      "rt": 1680
     },
     {
       "id": "auto-3",
       "author": "France Info",
-      "handle": "@franceinfo",
-      "topic": "sondages",
-      "text": "Présidentielle 2027 : Le Pen et Mélenchon continuent de dominer les sondages. Mais un scénario d'émergence d'un troisième candidat existe toujours selon les analystes.",
-      "likes": 1620,
-      "rt": 743
+      "handle": "@FranceInfo",
+      "topic": "centre",
+      "text": "David Lisnard propose une privatisation partielle de la Sécu, inspirée du modèle néerlandais. Les autres candidats dénoncent.",
+      "likes": 1850,
+      "rt": 945
     },
     {
       "id": "auto-4",
-      "author": "Mediapart",
-      "handle": "@mediapart",
+      "author": "Libération",
+      "handle": "@libe",
       "topic": "systeme",
-      "text": "Affaire Sarkozy-Kadhafi : la cour d'appel confirme qu'existe un pacte corruptif entre l'ex-président et le régime libyen pour financer la campagne de 2007.",
-      "likes": 3120,
-      "rt": 1587
+      "text": "Débat sur les dates de la présidentielle : 18 avril ou 2 mai ? Un calendrier qui révèle les tensions face à la perspective d'une victoire de l'extrême droite.",
+      "likes": 2670,
+      "rt": 1420
     },
     {
       "id": "auto-5",
-      "author": "Le Figaro",
-      "handle": "@lefigaro",
-      "topic": "systeme",
-      "text": "Nicolas Sarkozy privé de droit de vote et d'éligibilité pour 5 ans, mais il conserve son droit de parole. Décryptage d'une condamnation aux contours complexes.",
-      "likes": 1480,
-      "rt": 621
+      "author": "Le Monde",
+      "handle": "@lemondefr",
+      "topic": "economie",
+      "text": "Budget 2027 adopté grâce au soutien du RN. Les prélèvements obligatoires atteignent leur plus haut niveau depuis 2022.",
+      "likes": 2890,
+      "rt": 1510
     },
     {
       "id": "auto-6",
-      "author": "France Info",
-      "handle": "@franceinfo",
-      "topic": "centre",
-      "text": "Manuel Valls dénonce l'intenable statu quo des outre-mer dans un nouvel essai. L'ancien ministre revient sur la crise de Nouvelle-Calédonie et l'accord rejeté de Bougival.",
-      "likes": 892,
-      "rt": 348
+      "author": "Libération",
+      "handle": "@libe",
+      "topic": "systeme",
+      "text": "Hommage à Ginette Kolinka : la famille s'oppose à la présence du RN aux Invalides jeudi. Le parti maintient sa participation.",
+      "likes": 4120,
+      "rt": 2340
     },
     {
       "id": "auto-7",
-      "author": "Le Monde",
-      "handle": "@lemondefr",
-      "topic": "centre",
-      "text": "Présidentielle 2027 : le groupe parlementaire LIOT se déchire à 5 mois du scrutin. Les soutiens divergents à Teddy Riner et David Lisnard cristallisent les tensions.",
-      "likes": 1105,
-      "rt": 456
+      "author": "Mediapart",
+      "handle": "@mediapart",
+      "topic": "economie",
+      "text": "Budget 2027 : avec l'abstention du RN, le gouvernement augmente les taxes sur les précaires. Les hausses d'impôts visent les plus vulnérables.",
+      "likes": 3450,
+      "rt": 1890
     },
     {
       "id": "auto-8",
-      "author": "Libération",
-      "handle": "@libe",
-      "topic": "gauche",
-      "text": "Teddy Riner perd ses soutiens : le responsable des parrainages claque la porte. Les départs s'accumulent dans l'équipe du candidat-judoka à deux mois du scrutin.",
-      "likes": 1340,
-      "rt": 587
+      "author": "France Info",
+      "handle": "@FranceInfo",
+      "topic": "sondages",
+      "text": "Fact-check présidentielle 2027 : les Décodeurs du Monde vérifient les 101 affirmations-chocs des candidats et de leurs soutiens.",
+      "likes": 1920,
+      "rt": 1050
     }
   ],
   "mediaTopics": [
     {
-      "label": "Affaire Sarkozy-Libye",
+      "label": "Présidentielle 2027",
       "pct": 32,
+      "color": "#1F2937"
+    },
+    {
+      "label": "Budget et fiscalité",
+      "pct": 20,
       "color": "#DC2626"
     },
     {
-      "label": "Présidentielle 2027",
-      "pct": 28,
-      "color": "#2563EB"
-    },
-    {
-      "label": "Coalitions gauche",
-      "pct": 18,
-      "color": "#EA580C"
-    },
-    {
-      "label": "Crises outre-mer",
-      "pct": 10,
+      "label": "Mémoire et démocratie",
+      "pct": 16,
       "color": "#7C3AED"
     },
     {
-      "label": "Dynamiques droite-centre",
-      "pct": 7,
+      "label": "Coalitions politiques",
+      "pct": 14,
       "color": "#0891B2"
     },
     {
-      "label": "Affrontements sociaux",
-      "pct": 3,
-      "color": "#6B7280"
+      "label": "Politiques publiques",
+      "pct": 10,
+      "color": "#059669"
     },
     {
-      "label": "Contexte européen",
-      "pct": 2,
-      "color": "#10B981"
+      "label": "Médias et régulation",
+      "pct": 5,
+      "color": "#F59E0B"
+    },
+    {
+      "label": "Culture et société",
+      "pct": 3,
+      "color": "#6366F1"
     }
   ],
   "hotTopics": [
     {
       "id": "topic-1",
-      "title": "Jusqu'où peut-on juger un ancien président ?",
-      "summary": "La condamnation de Sarkozy à 5 ans ferme sans incarcération immédiate soulève des questions sur la responsabilité pénale des anciens chefs d'État et l'effectivité de la justice. Que signifie vraiment cette peine ?"
+      "title": "Privatisation de la Sécurité sociale",
+      "summary": "David Lisnard propose de confier les remboursements à des organismes privés. Quelle part de solidarité voulons-nous préserver dans notre protection sociale ?"
     },
     {
       "id": "topic-2",
-      "title": "La gauche française peut-elle gouverner unie en 2027 ?",
-      "summary": "L'accord écologistes-insoumis sur Mélenchon marque une tentative d'unification. Mais quels seront les enjeux réels de cette coalition et ses chances face aux autres candidatures ?"
+      "title": "Le calendrier électoral divise",
+      "summary": "Voter le 2 mai, au lendemain des mobilisations du 1er mai, ou décaler la date ? Comment concilier libertés publiques et organisation du scrutin ?"
     },
     {
       "id": "topic-3",
-      "title": "Qui sera le troisième candidat de la présidentielle ?",
-      "summary": "Avec Le Pen et Mélenchon en tête des sondages, l'hypothèse d'une émergence d'un candidat alternatif reste ouverte. Quels profils et quels programmes pourraient incarner cette rupture ?"
+      "title": "Extrême droite et institutions",
+      "summary": "La présence électorale du RN impose-t-elle de redéfinir les règles de participation aux événements nationaux ? Où tracer les limites ?"
     },
     {
       "id": "topic-4",
-      "title": "L'extrême droite européenne change-t-elle la donne politique ?",
-      "summary": "En Espagne, Vox pourrait entrer au gouvernement. Cette tendance à droite de l'Europe affectera-t-elle les trajectoires de la France et l'équilibre continental en 2027 ?"
+      "title": "Fiscalité et protection des précaires",
+      "summary": "Le budget 2027 augmente les impôts sur les bas revenus. Comment équilibrer redressement budgétaire et solidarité sociale ?"
     },
     {
       "id": "topic-5",
-      "title": "Les outre-mer sont-elles abandonnées par la République ?",
-      "summary": "Manuel Valls dénonce le statu quo intenable de ces territoires. Comment la présidentielle 2027 adressera-t-elle les crises récurrentes de la Nouvelle-Calédonie et des DOM-TOM ?"
+      "title": "Alliances électorales et valeurs",
+      "summary": "Gauche unie : comment les coalitions négocient-elles leurs différends éthiques sur l'antisémitisme ou les compromis idéologiques ?"
     },
     {
       "id": "topic-6",
-      "title": "La fragmentation des candidatures centrifuge-t-elle la droite ?",
-      "summary": "Les divisions au sein du groupe LIOT et les départs chez Teddy Riner illustrent une éparpillement des forces modérées. Peuvent-elles se recomposer avant 2027 ?"
+      "title": "Démocratie face aux tensions",
+      "summary": "Les institutions françaises peuvent-elles fonctionner normalement dans un contexte de polarisation croissante et de défiance envers le système ?"
     }
   ]
 }
